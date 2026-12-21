@@ -1,0 +1,168 @@
+Info: Processing symbol 'J1:Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical'.
+Info: Processing symbol 'U2:Sensor:Aosong_DHT11_5.5x12.0_P2.54mm'.
+Info: Processing symbol 'SW1:Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB'.
+Info: Processing symbol 'U1:Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm'.
+Info: Processing symbol 'J2:Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical'.
+Info: Processing symbol 'SW2:Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'.
+Added J1 (footprint 'Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical').
+Changed REF** reference designator to J1.
+Changed J1 value from PinHeader_1x08_P2.54mm_Vertical to Conn_01x04_Pin.
+Updated J1 symbol association from  to /be93d991-3044-4e33-ac68-5d03a2fbbdbd.
+Updated J1 fields.
+Updated J1 sheetname to '/'.
+Updated J1 sheetfile to 'Starbie.kicad_sch'.
+Updated J1 footprint filters to 'Connector*:*_1x??_*'.
+Add net unconnected-(U2-NC-Pad3).
+Connected U2 pin 3 to unconnected-(U2-NC-Pad3).
+Updated U2 unit metadata.
+Add net GND.
+Connected J1 pin 1 to GND.
+Add net +3.3V.
+Connected J1 pin 2 to +3.3V.
+Add net /SCL.
+Connected J1 pin 3 to /SCL.
+Add net /SDA.
+Connected J1 pin 4 to /SDA.
+Connected J2 pin 6 to unconnected-(J2-Pin_6-Pad6).
+Updated J1 unit metadata.
+Added J2 (footprint 'Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical').
+Changed REF** reference designator to J2.
+Changed J2 value from PinHeader_1x08_P2.54mm_Vertical to Conn_01x08_Pin.
+Updated J2 symbol association from  to /68334c59-4c42-4784-80f9-c40bde47a86e.
+Updated J2 fields.
+Updated J2 sheetname to '/'.
+Updated J2 sheetfile to 'Starbie.kicad_sch'.
+Updated J2 footprint filters to 'Connector*:*_1x??_*'.
+Connected J2 pin 1 to +3.3V.
+Connected J2 pin 2 to GND.
+Add net unconnected-(J2-Pin_8-Pad8).
+Connected J2 pin 8 to unconnected-(J2-Pin_8-Pad8).
+Add net unconnected-(J2-Pin_5-Pad5).
+Connected J2 pin 5 to unconnected-(J2-Pin_5-Pad5).
+Add net unconnected-(J2-Pin_7-Pad7).
+Connected J2 pin 7 to unconnected-(J2-Pin_7-Pad7).
+Add net unconnected-(J2-Pin_6-Pad6).
+Connected J2 pin 4 to /SDA.
+Connected J2 pin 3 to /SCL.
+Updated J2 unit metadata.
+Added R1 (footprint 'Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal').
+Changed REF** reference designator to R1.
+Changed R1 value from R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal to 10k.
+Updated R1 symbol association from  to /55db1aae-8f1f-4680-8a00-37c1030a8cd2.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'Starbie.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 1 to +3.3V.
+Add net /DHT11 DATA.
+Connected R1 pin 2 to /DHT11 DATA.
+Updated R1 unit metadata.
+Added SW1 (footprint 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB').
+Changed REF** reference designator to SW1.
+Changed SW1 value from SW_Cherry_MX_1.00u_PCB to SW_Push.
+Updated SW1 symbol association from  to /df4db8c8-55c1-451a-af38-fa5eb3c87f85.
+Updated SW1 fields.
+Updated SW1 sheetname to '/'.
+Updated SW1 sheetfile to 'Starbie.kicad_sch'.
+Connected SW1 pin 2 to GND.
+Add net /GPIO2.
+Connected SW1 pin 1 to /GPIO2.
+Updated SW1 unit metadata.
+Added SW2 (footprint 'Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB').
+Changed REF** reference designator to SW2.
+Changed SW2 value from SW_Cherry_MX_1.00u_PCB to SW_Push.
+Updated SW2 symbol association from  to /871a79c1-8a6b-4cf0-b5f9-e7a9a8f4c96a.
+Updated SW2 fields.
+Updated SW2 sheetname to '/'.
+Updated SW2 sheetfile to 'Starbie.kicad_sch'.
+Connected SW2 pin 2 to GND.
+Add net /GPIO3.
+Connected SW2 pin 1 to /GPIO3.
+Updated SW2 unit metadata.
+Added U1 (footprint 'Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm').
+Changed REF** reference designator to U1.
+Changed U1 value from QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm to ESP32-C3.
+Updated U1 symbol association from  to /4cc0707c-ee99-403e-84a2-59baa026afa4.
+Updated U1 fields.
+Updated U1 sheetname to '/'.
+Updated U1 sheetfile to 'Starbie.kicad_sch'.
+Updated U1 footprint filters to 'QFN*1EP*5x5mm*P0.5mm*EP3.7x3.7mm*'.
+Add net unconnected-(U1-GPIO19-Pad26).
+Connected U1 pin 26 to unconnected-(U1-GPIO19-Pad26).
+Add net unconnected-(U1-VDDA-Pad31).
+Connected U1 pin 32 to unconnected-(U1-VDDA-Pad31).
+Connected U1 pin 6 to /GPIO2.
+Connected U1 pin 8 to /GPIO3.
+Add net unconnected-(U1-MTDO-Pad13).
+Connected U1 pin 13 to unconnected-(U1-MTDO-Pad13).
+Connected U1 pin 2 to +3.3V.
+Add net unconnected-(U1-SPICS0-Pad21).
+Connected U1 pin 21 to unconnected-(U1-SPICS0-Pad21).
+Add net unconnected-(U1-U0TXD-Pad28).
+Connected U1 pin 28 to unconnected-(U1-U0TXD-Pad28).
+Connected U1 pin 14 to /SCL.
+Connected U1 pin 33 to GND.
+Add net unconnected-(U1-SPIHD-Pad19).
+Connected U1 pin 19 to unconnected-(U1-SPIHD-Pad19).
+Add net unconnected-(U1-MTCK-Pad12).
+Connected U1 pin 12 to unconnected-(U1-MTCK-Pad12).
+Add net unconnected-(U1-XTAL_32K_N-Pad5).
+Connected U1 pin 5 to unconnected-(U1-XTAL_32K_N-Pad5).
+Add net unconnected-(U1-U0RXD-Pad27).
+Connected U1 pin 27 to unconnected-(U1-U0RXD-Pad27).
+Add net unconnected-(U1-LNA_IN-Pad1).
+Connected U1 pin 1 to unconnected-(U1-LNA_IN-Pad1).
+Add net unconnected-(U1-MTDI-Pad10).
+Connected U1 pin 10 to unconnected-(U1-MTDI-Pad10).
+Add net /DH11 DATA.
+Connected U1 pin 16 to /DH11 DATA.
+Add net unconnected-(U1-GPIO18-Pad25).
+Connected U1 pin 25 to unconnected-(U1-GPIO18-Pad25).
+Add net unconnected-(U1-VDD3P3_CPU-Pad17).
+Connected U1 pin 17 to unconnected-(U1-VDD3P3_CPU-Pad17).
+Add net unconnected-(U1-XTAL_P-Pad30).
+Connected U1 pin 30 to unconnected-(U1-XTAL_P-Pad30).
+Add net unconnected-(U1-CHIP_EN-Pad7).
+Connected U1 pin 7 to unconnected-(U1-CHIP_EN-Pad7).
+Add net unconnected-(U1-XTAL_32K_P-Pad4).
+Connected U1 pin 4 to unconnected-(U1-XTAL_32K_P-Pad4).
+Add net unconnected-(U1-VDD3P3_RTC-Pad11).
+Connected U1 pin 11 to unconnected-(U1-VDD3P3_RTC-Pad11).
+Add net unconnected-(U1-VDD_SPI-Pad18).
+Connected U1 pin 18 to unconnected-(U1-VDD_SPI-Pad18).
+Add net unconnected-(U1-SPIQ-Pad24).
+Connected U1 pin 24 to unconnected-(U1-SPIQ-Pad24).
+Add net unconnected-(U1-VDDA-Pad31)_1.
+Connected U1 pin 31 to unconnected-(U1-VDDA-Pad31)_1.
+Connected U1 pin 15 to /SDA.
+Add net unconnected-(U1-SPID-Pad23).
+Connected U1 pin 23 to unconnected-(U1-SPID-Pad23).
+Add net unconnected-(U1-MTMS-Pad9).
+Connected U1 pin 9 to unconnected-(U1-MTMS-Pad9).
+Add net unconnected-(U1-XTAL_N-Pad29).
+Connected U1 pin 29 to unconnected-(U1-XTAL_N-Pad29).
+Connected U1 pin 3 to +3.3V.
+Add net unconnected-(U1-SPIWP-Pad20).
+Connected U1 pin 20 to unconnected-(U1-SPIWP-Pad20).
+Add net unconnected-(U1-SPICLK-Pad22).
+Connected U1 pin 22 to unconnected-(U1-SPICLK-Pad22).
+Updated U1 unit metadata.
+Added U2 (footprint 'Sensor:Aosong_DHT11_5.5x12.0_P2.54mm').
+Changed REF** reference designator to U2.
+Changed U2 value from Aosong_DHT11_5.5x12.0_P2.54mm to DHT11.
+Updated U2 symbol association from  to /d1eefe1a-9fb4-4143-8bc0-202e6e69e0df.
+Updated U2 fields.
+Updated U2 sheetname to '/'.
+Updated U2 sheetfile to 'Starbie.kicad_sch'.
+Updated U2 footprint filters to 'Aosong*DHT11*5.5x12.0*P2.54mm*'.
+Connected U2 pin 1 to +3.3V.
+Connected U2 pin 4 to GND.
+Connected U2 pin 2 to /DHT11 DATA.
+Warning: No net found for component J1 pad 7 (no pin 7 in symbol).
+Warning: No net found for component J1 pad 8 (no pin 8 in symbol).
+Warning: No net found for component J1 pad 6 (no pin 6 in symbol).
+Warning: No net found for component J1 pad 5 (no pin 5 in symbol).
+
+
+Info: Total warnings: 4, errors: 0.
